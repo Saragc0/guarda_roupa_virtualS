@@ -1,0 +1,71 @@
+.provador-virtual {
+  margin-top: 35px;
+  padding: 25px;
+  background: #f7f2eb;
+  border: 1px solid #e3d9cd;
+  border-radius: 16px;
+}
+
+.provador-virtual > label {
+  display: block;
+  margin: 14px 0 8px;
+}
+
+.provador-virtual select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9cfc1;
+  border-radius: 8px;
+  background: white;
+  color: #594535;
+  font: inherit;
+}
+
+.provador-imagens {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 24px 0;
+}
+.provador-imagens > div {
+  background: #ebe2d5;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.provador-imagens img {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.provador-consentimento {
+  font-size: 13px;
+  color: #796653;
+}
+
+.provador-botao {
+  background: #594535;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 16px;
+  width: 100%;
+  font: inherit;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.provador-botao:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .provador-imagens {
+    grid-template-columns: 1fr;
+  }
+}

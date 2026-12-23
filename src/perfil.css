@@ -1,0 +1,66 @@
+.meu-perfil {
+  background: #fffdf8;
+  border: 1px solid #e3d9cd;
+  padding: 28px;
+  border-radius: 18px;
+  margin: 32px 0;
+}
+
+.perfil-conteudo {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.perfil-foto {
+  width: 210px;
+  height: 300px;
+  background: #eee5d8;
+  border-radius: 14px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #887461;
+}
+
+.perfil-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.perfil-dados {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.perfil-dados input,
+.perfil-dados button,
+.perfil-upload {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d9cfc1;
+  font: inherit;
+}
+
+.perfil-dados button,
+.perfil-upload {
+  background: #594535;
+  color: white;
+  cursor: pointer;
+  text-align: center;
+}
+
+.perfil-upload input {
+  display: none;
+}
+
+.perfil-dados p {
+  color: #796653;
+  font-size: 14px;
+}

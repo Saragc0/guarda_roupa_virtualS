@@ -1,0 +1,110 @@
+.ia-section {
+  background: #fffdfa;
+  border: 1px solid #e4dace;
+  border-radius: 14px;
+  margin-top: 40px;
+  padding: 25px;
+}
+
+.ia-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e4dace;
+}
+
+.ia-avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e9dece;
+  color: #584334;
+  font: italic 32px Georgia, serif;
+}
+
+.ia-header p {
+  color: #857360;
+  font-size: 13px;
+}
+
+.ia-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 260px;
+  max-height: 500px;
+  overflow-y: auto;
+  padding: 25px 0;
+}
+
+.ia-message {
+  max-width: 85%;
+  padding: 16px;
+  border-radius: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+.ia-message.assistant {
+  align-self: flex-start;
+  background: #f0e8dc;
+  color: #493a2c;
+}
+
+.ia-message.user {
+  align-self: flex-end;
+  background: #584334;
+  color: white;
+}
+
+.ia-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.ia-suggestions button {
+  padding: 10px 14px;
+  background: #f8f5ef;
+  border: 1px solid #d7c9b9;
+  border-radius: 25px;
+  color: #584334;
+  font-size: 12px;
+}
+
+.ia-form {
+  display: flex;
+  gap: 10px;
+}
+
+.ia-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #d7c9b9;
+  border-radius: 8px;
+  background: white;
+  color: #332c26;
+}
+
+.ia-note {
+  margin-top: 12px !important;
+  color: #857360 !important;
+  font-size: 11px;
+}
+
+@media(max-width: 760px) {
+  .ia-section {
+    padding: 16px;
+  }
+
+  .ia-message {
+    max-width: 95%;
+    font-size: 14px;
+  }
+}
